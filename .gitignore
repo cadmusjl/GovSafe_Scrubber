@@ -1,0 +1,19 @@
+# PyInstaller encryption key - DO NOT COMMIT
+.pyinstaller_key
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
